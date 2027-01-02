@@ -2,7 +2,7 @@
 
 **桌面上可以一个图标都不留。** 无极 WinRust 把常用应用、文件和文件夹收进 Windows 11 底部的透明任务栏。鼠标移到收纳盒上就能展开，移开后，桌面只留下壁纸和你选的小组件。
 
-[**下载 v0.4.22 · Windows x64 单文件版**](https://github.com/AI-wuji/Wuji-WinRust/releases/download/v0.4.22/Wuji-WinRust-0.4.22-Windows-x64.exe)　·　[更新日志](https://github.com/AI-wuji/Wuji-WinRust/releases/tag/v0.4.22)　·　[介绍视频](https://www.bilibili.com/video/BV1vs26z3Eau/?share_source=copy_web&vd_source=48f57dbb13d1f360532fc28bde365ef7)　·　[历史版本](https://github.com/AI-wuji/Wuji-WinRust/releases)
+[**下载 v0.4.24 · Windows x64 单文件版**](https://github.com/AI-wuji/Wuji-WinRust/releases/download/v0.4.24/Wuji-WinRust-0.4.24-Windows-x64.exe)　·　[更新日志](https://github.com/AI-wuji/Wuji-WinRust/releases/tag/v0.4.24)　·　[介绍视频](https://www.bilibili.com/video/BV1vs26z3Eau/?share_source=copy_web&vd_source=48f57dbb13d1f360532fc28bde365ef7)　·　[历史版本](https://github.com/AI-wuji/Wuji-WinRust/releases)
 
 ![透明任务栏居中停靠，时钟天气和系统监控分列桌面两侧](docs/screenshots/live-desktop.jpg)
 
